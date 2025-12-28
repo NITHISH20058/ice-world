@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <title>Web Design Mastery | IceWorld</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0; background-color: #f7f3e9; color: #333;">
+    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background-color: #ffffff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);">
+        <div class="nav__header" style="display: flex; align-items: center;">
+            <div class="nav__logo">
+                <a href="#" class="logo" style="font-size: 1.5rem; font-weight: bold; color: #ff5757; text-decoration: none;">Ice <span style="color: #ffc107;">World</span></a>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn" style="display: none; cursor: pointer; font-size: 1.5rem; margin-left: 1rem;">
+                <i class="ri-menu-3-line"></i>
+            </div>
+        </div>
+        <ul class="nav__links" id="nav-links" style="list-style: none; display: flex; gap: 2rem; margin: 0; padding: 0;">
+            <li><a href="#home" style="color: #555; text-decoration: none; font-weight: bold; transition: color 0.3s;">Home</a></li>
+            <li><a href="#menu" style="color: #555; text-decoration: none; font-weight: bold; transition: color 0.3s;">Menu</a></li>
+            <li><a href="#categories" style="color: #555; text-decoration: none; font-weight: bold; transition: color 0.3s;">Categories</a></li>
+            <li><a href="#contact" style="color: #555; text-decoration: none; font-weight: bold; transition: color 0.3s;">Contact Us</a></li>
+        </ul>
+        <div class="nav__btns" style="display: flex; gap: 1rem;">
+            <button class="btn" style="background-color: transparent; border: none; font-size: 1.2rem; cursor: pointer; color: #555; transition: color 0.3s;"><i class="ri-shopping-cart-line"></i></button>
+            <button class="btn" style="background-color: transparent; border: none; font-size: 1.2rem; cursor: pointer; color: #555; transition: color 0.3s;"><i class="ri-notification-3-fill"></i></button>
+        </div>
+    </nav>
+    <header id="home" style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: 4rem 2rem; background-color: #fff; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
+        <div class="header__image" style="width: 100%; max-width: 600px; margin-bottom: 2rem;">
+            <img src=https://cdn.wallpapersafari.com/63/99/JnAPqz.jpg alt="header" style="width: 100%;"/>
+        </div>
+        <div class="header__content">
+            <h1 style="font-size: 2.5rem; color: #ff5757; margin-bottom: 1rem;">WELCOME TO OUR <span style="color: #ffc107;">ICECREAM</span> WORLD 🍦</h1>
+            <p class="section__description" style="font-size: 1rem; color: #666; max-width: 800px; margin: 0 auto 2rem;">
+                Indulge in a delightful journey of flavors! Discover creamy, delicious ice creams crafted to bring joy to every scoop. Welcome to your sweet escape.
+            </p>
+            <div class="header__btn">
+                <button class="btn" style="background-color: #ff5757; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s;box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+            </div>
+            <ul class="socials" style="list-style: none; display: flex; justify-content: center; gap: 1.5rem; margin-top: 2rem; padding: 0;">
+                <li>
+                    <a href="#" style="color: #ff5757; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-facebook-circle-fill"></i></a>
+                </li>
+                 <li>
+                    <a href="#" style="color: #ff5757; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-twitter-fill"></i></a>
+                </li>
+                 <li>
+                    <a href="#" style="color: #ff5757; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-pinterest-fill"></i></a>
+                </li>
+                <li>
+                    <a href="#" style="color: #ff5757; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-phone-fill"></i></a>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <section class="section__container popular__container" id="menu" style="padding: 4rem 2rem; text-align: center;">
+        <h2 class="section__header" style="font-size: 2rem; color: #ff5757; margin-bottom: 2rem;">Popular Ice-Cream 🍨</h2>
+        <div class="popular__grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+            <div class="popular__card" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left; transition: transform 0.3s;">
+                <img src=https://thumbs.dreamstime.com/b/vibrant-tango-mango-dessert-raspberry-sorbet-features-sorbets-elegantly-scooped-topped-whipped-cream-fresh-fruits-354534118.jpg?w=768 alt="popular" style="width: 100%; height: 200px; object-fit: cover;"/>
+                <div class="popular__card__content" style="padding: 1rem;">
+                    <h4 style="font-size: 1.2rem; margin: 0 0 0.5rem; color: #333;">Mango Tango Sorbet</h4>
+                    <h3 style="font-size: 1.5rem; color: #ffc107; margin: 0;">$5.49</h3>
+                </div>
+            </div>
+            <div class="popular__card" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left; transition: transform 0.3s;">
+                <img src=https://tse1.mm.bing.net/th/id/OIP.XmCwQXSA1J-1oqcYt6nk3QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3 "alt="popular" style="width: 100%; height: 200px; object-fit: cover;"/>
+                <div class="popular__card__content" style="padding: 1rem;">
+                    <h4 style="font-size: 1.2rem; margin: 0 0 0.5rem; color: #333;">Chocolate Fudge Delight</h4>
+                    <h3 style="font-size: 1.5rem; color: #ffc107; margin: 0;">$6.49</h3>
+                </div>
+            </div>
+            <div class="popular__card" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left; transition: transform 0.3s;">
+                <img src=https://gingersnapsbakingaffairs.com/wp-content/uploads/2023/06/strawberry-swirl-ice-cream-bowl-1200px-1024x1536.jpg alt="popular" style="width: 100%; height: 200px; object-fit: cover;"/>
+                <div class="popular__card__content" style="padding: 1rem;">
+                    <h4 style="font-size: 1.2rem; margin: 0 0 0.5rem; color: #333;">Strawberry Swirl Bliss</h4>
+                    <h3 style="font-size: 1.5rem; color: #ffc107; margin: 0;">$4.49</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section__container discover__container" id="categories" style="padding: 4rem 2rem; text-align: center;">
+        <h2 class="section__header" style="font-size: 2rem; color: #ff5757; margin-bottom: 1rem;">Most Selling Ice-Cream 🏆</h2>
+        <p class="section__description" style="font-size: 1rem; color: #666; max-width: 800px; margin: 0 auto 2rem;">
+            Discover our crowd favorites! These ice creams are loved by everyone and have become the top picks for their irresistible flavors and creamy textures.
+        </p>
+        <div class="discover__grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://www.budgetearth.com/wp-content/uploads/2017/10/Double-Chocolate-Crunch-Brownie-Recipe.jpg alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Double Chocolate Crunch</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">
+                        Dive into a chocolate lover's paradise with our **Double Chocolate Crunch**. This rich and creamy ice cream is made with premium cocoa and blended with crunchy chocolate chunks to have a texture.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $6.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$9.99</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://www.cakesandbakes.co.uk/files/10000/strawberry-bliss-cheesecake-1717760830.jpg alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Strawberry Cheesecake Bliss</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: -10px;">
+                        Experience the perfect harmony of fruity and creamy with our **Strawberry Cheesecake Bliss**. Every spoonful feels like enjoying a slice of fresh strawberry cheesecake.Few desserts strike the perfect balance between creamy decadence</p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $4.59 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$7.99</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn1" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://insanelygoodrecipes.com/wp-content/uploads/2024/10/Butter-Pecan-Cake-with-a-Slice-Removed-500x500.jpg alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Butter Penaca Caramel</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">
+                        Butter pecan ice cream is more than just another flavor.This balance between sweet and savory makes butter pecan a standout choice for those who appreciate complex flavors in their desserts.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $6.39 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$10.99</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://th.bing.com/th/id/R.283dc523d0ee95b24599dd1b089e8dea?rik=0qBlXRhVWcZXDw&riu=http%3a%2f%2fmda.bigoven.com%2fpics%2fbiscuit-tortoni-2.jpg&ehk=ZP6QIW%2bGyqjGehvz2fkWx8Kuviu5l5XuG9TmQn6o3S4%3d&risl=&pid=ImgRaw&r=0 alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Biscuit Tortoni</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">
+                        Experience the perfect harmony of fruity and creamy with our **Strawberry Cheesecake Bliss**. Every spoonful feels like enjoying a slice of fresh strawberry cheesecake, making it an irresistible dessert.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $5.49 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$8.99</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://i.pinimg.com/originals/b7/ce/ab/b7ceab1bd062c66295b475dbd1eed849.jpg alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Classic Cookies and Cream</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">
+                        Savor the timeless charm of our **Classic Cookies and Cream**. Made with velvety smooth vanilla ice cream, it is generously packed with chunks of chocolate cookies to create a delightful crunch in every bite.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $5.49 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$10.49</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://i.pinimg.com/originals/a8/c8/24/a8c824642b18d8226efa5be68c012734.jpg alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Mint Chocolate Chip</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 3rem;">
+                        A classic for a reason! Our **Mint Chocolate Chip** offers a refreshing minty coolness perfectly balanced with rich, dark chocolate flakes. It's a classic combination that never disappoints.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 0rem;">
+                        $4.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$7.99</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://pistachioparadise.com.au/cdn/shop/files/AECB19ED-81A8-4090-AF0C-36F8651F2ABC_13e53d66-bcaa-421a-944d-ac79e17beaba.jpg?v=1718021655&width=1500 alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Pistachio Paradise</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">
+                        For a sophisticated palate, our **Pistachio Paradise** is a dream. Made with real roasted pistachios, this creamy and nutty flavor is a luxurious treat that feels both decadent and light.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $7.49 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$11.99</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="discover__card__" style="background-color: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: left;">
+                <img src=https://i.pinimg.com/originals/07/e6/7d/07e67d15d35731b15ec0d976a2a86217.jpg alt="discover" style="width: 100%; height: 250px; object-fit: cover;"/>
+                <div class="discover__card__content" style="padding: 1.5rem;">
+                    <h4 style="font-size: 1.3rem; margin: 0 0 0.5rem; color: #333;">Espresso Bean Blast</h4>
+                    <p class="section__description" style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">
+                        Start your day (or end your night!) with a kick from our **Espresso Bean Blast**. This bold coffee-flavored ice cream is infused with finely ground espresso beans for an invigorating and rich taste.
+                    </p>
+                    <h3 style="font-size: 1.8rem; color: #ff5757; margin-bottom: 1rem;">
+                        $5.99 <span style="text-decoration: line-through; color: #999; font-size: 1rem;">$9.49</span>
+                    </h3>
+                    <div class="discover__card__btn">
+                        <button class="btn" style="background-color: #ffc107; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="banner" style="background-color: #ffc107; padding: 4rem 2rem; text-align: center;">
+        <div class="banner__image"></div>
+        <div class="banner__content">
+            <h2 class="section__header" style="font-size: 2rem; color: #fff; margin-bottom: 1rem;">
+                Get Yummy Ice-Cream at a Reasonable Price 💸
+            </h2>
+            <p class="section__description" style="font-size: 1rem; color: #fff; max-width: 800px; margin: 0 auto 2rem;">
+                Treat yourself to delightful ice creams without breaking the bank! Enjoy premium quality and mouthwatering flavors at prices that make every scoop worth it.
+            </p>
+            <div class="banner__flex" style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <div class="banner__card" style="background-color: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 250px;">
+                    <img src=https://cdn.pixabay.com/photo/2017/10/31/20/56/apples-2906457_1280.jpg alt="banner" style="width: 80px; height: 80px; margin-bottom: 1rem;"/>
+                    <h4 style="font-size: 1.2rem; color: #333; margin: 0;">Fresh & Natural</h4>
+                </div>
+                <div class="banner__card" style="background-color: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 250px;">
+                    <img src=https://www.yachtingnews.com/wp-content/uploads/2024/07/FSC_Boxes_Quick-Courtesy-Quick.jpg alt="banner" style="width: 80px; height: 80px; margin-bottom: 1rem;"/>
+                    <h4 style="font-size: 1.2rem; color: #333; margin: 0;">Quick Packaging</h4>
+                </div>
+                <div class="banner__card" style="background-color: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 250px;">
+                    <img src=https://cdn.vectorstock.com/i/500p/14/91/fast-delivery-service-concept-courier-vector-53841491.jpg alt="banner" style="width: 80px; height: 80px; margin-bottom: 1rem;"/>
+                    <h4 style="font-size: 1.2rem; color: #333; margin: 0;">Fast Delivery</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section__container subscribe__container" id="contact" style="padding: 4rem 2rem; text-align: center;">
+        <div class="subscribe__content" style="background-color: #fff; padding: 3rem 2rem; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); max-width: 700px; margin: 0 auto;">
+            <h2 class="section__header" style="font-size: 2rem; color: #ff5757; margin-bottom: 1rem;">Subscribe For Discounts 🎉</h2>
+            <p class="section__description" style="font-size: 1rem; color: #666; margin-bottom: 2rem;">
+                Don't miss out on sweet deals! Subscribe now to receive exclusive discounts and updates on our latest ice cream flavors and special offers.
+            </p>
+            <form action="/" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+                <input type="text" placeholder="Type Your Email" style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; flex-grow: 1; max-width: 300px;"/>
+                <button class="btn" style="background-color: #ff5757; color: #fff; padding: 0.8rem 2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: background-color 0.3s; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    <footer style="background-color: #333; color: #fff; padding: 3rem 2rem; text-align: center;">
+        <div class="section__container footer__container" style="display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+            <div class="footer__col">
+                <a href="#" class="logo" style="font-size: 1.5rem; font-weight: bold; color: #fff; text-decoration: none;">Ice<span style="color: #ffc107;">World</span></a>
+            </div>
+            <div class="footer__col">
+                <ul class="footer__links" style="list-style: none; display: flex; gap: 1rem; padding: 0;">
+                    <li><a href="#home" style="color: #fff; text-decoration: none; transition: color 0.3s;">Home</a></li>
+                    <li><a href="#menu" style="color: #fff; text-decoration: none; transition: color 0.3s;">Menu</a></li>
+                    <li><a href="#categories" style="color: #fff; text-decoration: none; transition: color 0.3s;">Categories</a></li>
+                    <li><a href="#contact" style="color: #fff; text-decoration: none; transition: color 0.3s;">Contact Us</a></li> 
+                </ul>
+            </div>
+            <div class="footer__col">
+                <ul class="socials" style="list-style: none; display: flex; justify-content: center; gap: 1.5rem; padding: 0;">
+                    <li>
+                        <a href="#" style="color: #ffc107; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-facebook-circle-fill"></i></a>
+                    </li>
+                     <li>
+                        <a href="#" style="color: #ffc107; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-twitter-fill"></i></a>
+                    </li>
+                     <li>
+                        <a href="#" style="color: #ffc107; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-pinterest-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="#" style="color: #ffc107; font-size: 1.5rem; transition: color 0.3s;"><i class="ri-phone-fill"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bar" style="border-top: 1px solid #555; margin-top: 2rem; padding-top: 1rem; font-size: 0.9rem; color: #bbb;">
+            Copyright© 2025 Web Design Mastery. All rights reserved.
+        </div>
+    </footer>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+</body>
+</html>
